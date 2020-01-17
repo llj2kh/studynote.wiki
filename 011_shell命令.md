@@ -27,3 +27,11 @@ tee将标准输入，显示在屏幕的同时写入file2，tee默认覆盖，-a�
 - declare -A var
 - var=([apple]=red [orange]=orange)
 declare 声明一个关联数组，及赋值格式。
+- mkdir -p /home/aa/bb/cc/dd
+创建目录，忽略以存在的目录，同时创建缺失的部分。
+- split -b 10k file
+将文件分割成10k大小的一系列文件。
+- $RANDOM
+生成随机数
+- tempfile
+生成随机文件，返回路径
