@@ -35,3 +35,16 @@ declare 声明一个关联数组，及赋值格式。
 生成随机数
 - tempfile
 生成随机文件，返回路径
+- gpg -c file
+用gpg采用交互方式读取口令，对文件file进行加密，生成file.gpg
+- gpg file.gpg
+读取口令，然后对文件进行解密
+- base64  是一组类似的编码方案，它通过将ASCII字符转换成以64为基数的形式来用ASCII字符串描述二进制数据。
+- base64 file > outfile
+将文件编码成Base64格式
+- base64 -d file > outfile
+解码Base64格式的数据
+- md5sum 与 sha1sum sha256sum 都是单向散列算法，均无法逆推出原始数据。他们通常用于验证数据完整性或为特定数据生成唯一的密钥。
+- md5sum file
+- sha1sum file
+- sha256sum file
