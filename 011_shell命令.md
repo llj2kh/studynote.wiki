@@ -48,3 +48,19 @@ declare 声明一个关联数组，及赋值格式。
 - md5sum file
 - sha1sum file
 - sha256sum file
+- wait
+使脚本只有在所有的子进程或后台进程全部终止或完成之后才能结束
+- scp filename user@remotehost:/home/path
+scp(secure copy)是通过ssh加密通道进行传输文件的命令。
+- scp -r 对文件夹进行递归复制
+- scp -p 在复制文件的同时保留文件的权限和模式
+- ssh user@localhost -p 4422
+-p 指定ssh服务器端口
+- du -k | sort -nrk 1 |head
+找出指定目录中最大的10个文件或目录
+-k 以k为单位；sort -nrk 1 对第一列依数值逆序排序；
+- find . -type f -exec du -k {} \; | sort -nrk 1 | head
+仅找出10个最大的文件
+- time command
+计算命令执行时间
+
