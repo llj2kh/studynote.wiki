@@ -1,8 +1,8 @@
 # json: javascript对象表示法（JavaScript Obect Notation)  
 json是存储和交换文本信息的语法，类似xml  
 json比xml更小、更快、更易解析。  
-- javascript程序能够使用内建的eval()函数，用json数据来生成原生的JavaScript对象。  
-  
+- javascript程序能够使用内建的eval()函数，用json数据来生成原生的JavaScript对象。  
+  
   
 ## json语法  
 ### json语法规则  
@@ -10,8 +10,8 @@ json语法是javascript对象表示法的子集。
 - 数据在名称/值对中  
 - 数据由逗号分隔  
 - 花括号保存对象  
-- 方括号保存数组  
-  
+- 方括号保存数组  
+  
   
 ### JSON 名称/值对  
 JSON 数据的书写格式是：名称/值对。  
