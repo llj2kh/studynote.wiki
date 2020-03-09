@@ -64,7 +64,7 @@ scp(secure copy)是通过ssh加密通道进行传输文件的命令。
 - du -k | sort -nrk 1 |head  
 找出指定目录中最大的10个文件或目录  
 -k 以k为单位；sort -nrk 1 对第一列依数值逆序排序；  
-- find . -type f -exec du -k {} \; | sort -nrk 1 | head  
+- find . -type f -exec du -k {} \\; | sort -nrk 1 | head  
 仅找出10个最大的文件  
 - time command  
 计算命令执行时间  
