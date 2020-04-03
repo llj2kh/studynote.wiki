@@ -79,27 +79,27 @@ v2ray文件格式详情鉴于配置太长，小菜在这里放一个v2ray 配置
   
 ### 客户端配置  
   
-- 安装
-在线安装如果不能访问，可以先下载对应的安装包，然后运行：
-` sudo bash go.sh --local /v2ray-linux-arm.zip` ,利用 --local 指定安装包。
-- 配置
+- 安装  
+在线安装如果不能访问，可以先下载对应的安装包，然后运行：  
+` sudo bash go.sh --local /v2ray-linux-arm.zip` ,利用 --local 指定安装包。  
+- 配置  
 将工具生成的配置脚本替换原来的 config.json 文件即可,或者填入文件相应位置，或将配置内容填入图形客户端的相应位置。  
-
-- 测试一下配置文件有没有问题
-v2ray -test -config /etc/v2ray/config.json
-
-- sudo systemctl start v2ray //启动v2ray服务
-
-- sudo systemctl status v2ray //查看v2ray运行状态
-
-- sudo systemctl enable v2ray //将v2ray加入开机自启动
-
-- 卸载
-systemctl stop v2ray
-systemctl disable v2ray
-
-rm -rf /etc/v2ray/*
-rm -rf /usr/bin/v2ray/*
-rm -rf /var/log/v2ray/*
-rm -rf /lib/systemd/system/v2ray.service
-rm -rf /etc/init.d/v2ray
+  
+- 测试一下配置文件有没有问题  
+v2ray -test -config /etc/v2ray/config.json  
+  
+- sudo systemctl start v2ray //启动v2ray服务  
+  
+- sudo systemctl status v2ray //查看v2ray运行状态  
+  
+- sudo systemctl enable v2ray //将v2ray加入开机自启动  
+  
+- 卸载  
+systemctl stop v2ray  
+systemctl disable v2ray  
+  
+rm -rf /etc/v2ray/*  
+rm -rf /usr/bin/v2ray/*  
+rm -rf /var/log/v2ray/*  
+rm -rf /lib/systemd/system/v2ray.service  
+rm -rf /etc/init.d/v2ray  
