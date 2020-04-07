@@ -5,6 +5,7 @@
 [谷歌云用v2ray搭建梯子](https://waliblog.com/server/2019/04/20/googleCloudV2ray-3.html)  
 [v2ray 官方教程](https://www.v2ray.com/chapter_00/install.html)  
 [谷歌云一键搭建V2Ray 详细图文教程](http://ccacav.com/?p=731) 本文没有按照此方法。  
+[v2ray相关资料，比较系统详细](https://toutyrater.github.io/)
   
 资源：  
 [v2ray在线配置生成器](https://intmainreturn0.com/v2ray-config-gen/#)  
